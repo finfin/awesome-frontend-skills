@@ -15,7 +15,6 @@
 - [動畫 Animation](#動畫-animation)
 - [測試 Testing](#測試-testing)
 - [程式碼品質 Code Quality](#程式碼品質-code-quality)
-- [TypeScript](#typescript)
 - [建置工具 Build Tools](#建置工具-build-tools)
 - [影片製作 Video](#影片製作-video)
 - [認證 Auth](#認證-auth)
@@ -109,7 +108,14 @@ npx skills add <owner/repo> --all
 |---|---|---|
 | [sveltejs/ai-tools](https://github.com/sveltejs/ai-tools) 🔺 官方 | `svelte-code-writer` — Svelte 程式碼生成（官方團隊維護） | `npx skills add sveltejs/ai-tools --skill svelte-code-writer` |
 |  | `svelte-core-bestpractices` — 撰寫快速、穩健、現代 Svelte 程式碼的指引：反應性、事件處理、樣式、函式庫整合 | `npx skills add sveltejs/ai-tools --skill svelte-core-bestpractices` |
-| [claude-skills/sveltekit-svelte5-tailwind-skill](https://github.com/claude-skills/sveltekit-svelte5-tailwind-skill) | `sveltekit-svelte5-tailwind-skill` — SvelteKit 2 + Svelte 5 + Tailwind CSS v4 完整整合技能 | `npx skills add claude-skills/sveltekit-svelte5-tailwind-skill` |
+
+### Solid
+
+| 儲存庫 | 技能 | 安裝指令 |
+|---|---|---|
+| [solidjs/solid](https://github.com/solidjs/solid) 🔺 官方 | `solid-2.0`、`reactivity-diagnostics`、`server-components`、`agent-loops` — 給 agent 的 Solid 2.0 入門（API 與 Solid 1.x、React 都不同）、`STRICT_READ_UNTRACKED` 等開發期診斷碼的修法、`@solidjs/web` 的 server component 與 slot 規則、用 `@solidjs/diagnostics` 產出的 artifact 驗證生成的程式碼 | `npx skills add solidjs/solid --skill solid-2.0` |
+
+> 📌 以 Solid 2.0 為準。這些技能也隨 `solid-js` npm 套件發佈（`node_modules/solid-js/skills/`）。
 
 ### TanStack
 
@@ -193,17 +199,7 @@ npx skills add <owner/repo> --all
 |---|---|---|
 | [sanyuan0704/sanyuan-skills](https://github.com/sanyuan0704/sanyuan-skills) | `code-review-expert` — 涵蓋 SOLID 原則、資安掃描（XSS、注入、SSRF）、效能（N+1、快取）、錯誤處理的完整程式碼審查；P0-P3 嚴重度，修復前向使用者確認 | `npx skills add sanyuan0704/sanyuan-skills --path skills/code-review-expert` |
 | [awesome-skills/code-review-skill](https://github.com/awesome-skills/code-review-skill) | `code-review-skill` — 11+ 語言/框架指南（React 19、Vue 3.5、TypeScript、Java、Go、Rust、C/C++、CSS、架構、效能）；四階段審查流程；6 級嚴重度標籤（blocking → praise）；漸進式載入（核心約 190 行 + 按需加載參考文件） | `git clone https://github.com/awesome-skills/code-review-skill ~/.claude/skills/code-review-skill` |
-
----
-
-## TypeScript
-
-| 儲存庫 | 技能 | 安裝指令 |
-|---|---|---|
-| [bmad-labs/skills](https://github.com/bmad-labs/skills) | `typescript-clean-code` — TypeScript clean code 模式、架構規範、重構指引、PR review 原則 | `npx skills add bmad-labs/skills --skill typescript-clean-code` |
-| [bmad-labs/skills](https://github.com/bmad-labs/skills) | `typescript-unit-testing` — TS/NestJS 單元測試（Jest、DeepMocked、mongodb-memory-server、pg-mem、Kafka、Redis） | `npx skills add bmad-labs/skills --skill typescript-unit-testing` |
-| [bmad-labs/skills](https://github.com/bmad-labs/skills) | `typescript-e2e-testing` — TypeScript E2E 測試策略與 TDD 流程 | `npx skills add bmad-labs/skills --skill typescript-e2e-testing` |
-| [SpillwaveSolutions/mastering-typescript-skill](https://github.com/SpillwaveSolutions/mastering-typescript-skill) | `mastering-typescript` — 企業級 TypeScript 5.9+：泛型、映射型別、條件型別、satisfies 運算子、Zod 驗證、React + NestJS 整合、現代工具鏈（Vite 7、pnpm、ESLint 9） | `npx skills add SpillwaveSolutions/mastering-typescript-skill --skill mastering-typescript` |
+| [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist) | `frontend-checklist-global` — 用單一入口，依 Front-End Checklist 完整規則庫稽核前端 codebase（HTML、CSS、JavaScript、React/Next.js、無障礙、效能、SEO、資安、圖片、隱私、i18n、測試）；另有約 390 個單條規則技能（如 `https`、`accessible-tables`）可個別安裝 | `npx skills add thedaviddias/Front-End-Checklist --skill frontend-checklist-global` |
 
 ---
 
@@ -224,7 +220,6 @@ npx skills add <owner/repo> --all
 | 儲存庫 | 技能 | 安裝指令 |
 |---|---|---|
 | [remotion-dev/skills](https://github.com/remotion-dev/skills) 🔺 官方 | `remotion-best-practices` — React 影片製作；作為入口，導向各個 Remotion 官方技能（建立專案、markup 與動畫、字幕、地圖、渲染、Studio、升級） | `npx skills add remotion-dev/skills` |
-| [inference-sh/skills](https://github.com/inference-sh/skills) | `remotion-render` — 透過 inference.sh 把 Remotion（React/TSX）作品渲染成 MP4 | `npx skills add inference-sh/skills --skill remotion-render` |
 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | `remotion` — Stitch + Remotion 影片製作 | `npx skills add google-labs-code/stitch-skills --skill remotion` |
 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) 🔺 官方 | `hyperframes` — 用 HyperFrames 以 HTML/CSS 製作、編輯、加上動畫並渲染影片（產品發表片、解說影片、字幕、圖表、標題卡） | `npx skills add heygen-com/hyperframes --skill hyperframes` |
 

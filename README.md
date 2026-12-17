@@ -15,7 +15,6 @@ A curated list of frontend-related Agent Skills repositories that include a `SKI
 - [Animation](#animation)
 - [Testing](#testing)
 - [Code Quality](#code-quality)
-- [TypeScript](#typescript)
 - [Build Tools](#build-tools)
 - [Video](#video)
 - [Auth](#auth)
@@ -108,7 +107,14 @@ npx skills add <owner/repo> --all
 |---|---|---|
 | [sveltejs/ai-tools](https://github.com/sveltejs/ai-tools) 🔺 Official | `svelte-code-writer` — Svelte code generation (maintained by the official team) | `npx skills add sveltejs/ai-tools --skill svelte-code-writer` |
 |  | `svelte-core-bestpractices` — Writing fast, robust, modern Svelte code: reactivity, event handling, styling, library integration | `npx skills add sveltejs/ai-tools --skill svelte-core-bestpractices` |
-| [claude-skills/sveltekit-svelte5-tailwind-skill](https://github.com/claude-skills/sveltekit-svelte5-tailwind-skill) | `sveltekit-svelte5-tailwind-skill` — Comprehensive SvelteKit 2 + Svelte 5 + Tailwind CSS v4 integration skill | `npx skills add claude-skills/sveltekit-svelte5-tailwind-skill` |
+
+### Solid
+
+| Repository | Skill | Install |
+|---|---|---|
+| [solidjs/solid](https://github.com/solidjs/solid) 🔺 Official | `solid-2.0`, `reactivity-diagnostics`, `server-components`, `agent-loops` — Solid 2.0 primer for agents (the API differs from Solid 1.x and from React), fixes for dev diagnostic codes like `STRICT_READ_UNTRACKED`, server component and slot rules for `@solidjs/web`, verifying generated code with `@solidjs/diagnostics` artifacts | `npx skills add solidjs/solid --skill solid-2.0` |
+
+> 📌 Targets Solid 2.0. The skills also ship inside the `solid-js` npm package (`node_modules/solid-js/skills/`).
 
 ### TanStack
 
@@ -192,17 +198,7 @@ npx skills add <owner/repo> --all
 |---|---|---|
 | [sanyuan0704/sanyuan-skills](https://github.com/sanyuan0704/sanyuan-skills) | `code-review-expert` — Comprehensive code review with SOLID principles, security scan (XSS, injection, SSRF), performance (N+1, caching), error handling; P0–P3 severity, confirms with user before fixes | `npx skills add sanyuan0704/sanyuan-skills --path skills/code-review-expert` |
 | [awesome-skills/code-review-skill](https://github.com/awesome-skills/code-review-skill) | `code-review-skill` — 11+ language/framework guides (React 19, Vue 3.5, TypeScript, Java, Go, Rust, C/C++, CSS, architecture, performance); four-phase review process; 6-tier severity labels (blocking → praise); progressive loading (~190 lines core + on-demand references) | `git clone https://github.com/awesome-skills/code-review-skill ~/.claude/skills/code-review-skill` |
-
----
-
-## TypeScript
-
-| Repository | Skill | Install |
-|---|---|---|
-| [bmad-labs/skills](https://github.com/bmad-labs/skills) | `typescript-clean-code` — TypeScript clean code patterns, architecture conventions, refactoring guidelines, and PR review principles | `npx skills add bmad-labs/skills --skill typescript-clean-code` |
-| [bmad-labs/skills](https://github.com/bmad-labs/skills) | `typescript-unit-testing` — TS/NestJS unit testing with Jest, DeepMocked, mongodb-memory-server, pg-mem, Kafka, and Redis | `npx skills add bmad-labs/skills --skill typescript-unit-testing` |
-| [bmad-labs/skills](https://github.com/bmad-labs/skills) | `typescript-e2e-testing` — TypeScript E2E testing strategy and TDD workflow | `npx skills add bmad-labs/skills --skill typescript-e2e-testing` |
-| [SpillwaveSolutions/mastering-typescript-skill](https://github.com/SpillwaveSolutions/mastering-typescript-skill) | `mastering-typescript` — Enterprise-grade TypeScript 5.9+: generics, mapped types, conditional types, satisfies operator, Zod validation, React + NestJS integration, modern toolchain (Vite 7, pnpm, ESLint 9) | `npx skills add SpillwaveSolutions/mastering-typescript-skill --skill mastering-typescript` |
+| [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist) | `frontend-checklist-global` — Audit a frontend codebase against the full Front-End Checklist rule corpus (HTML, CSS, JavaScript, React/Next.js, accessibility, performance, SEO, security, images, privacy, i18n, testing) through one entry point; ~390 single-rule skills (e.g. `https`, `accessible-tables`) can be installed on their own | `npx skills add thedaviddias/Front-End-Checklist --skill frontend-checklist-global` |
 
 ---
 
@@ -223,7 +219,6 @@ npx skills add <owner/repo> --all
 | Repository | Skill | Install |
 |---|---|---|
 | [remotion-dev/skills](https://github.com/remotion-dev/skills) 🔺 Official | `remotion-best-practices` — React-based video production; entry point that routes to the official Remotion skills (create, markup and animation, captions, maps, render, Studio, upgrade) | `npx skills add remotion-dev/skills` |
-| [inference-sh/skills](https://github.com/inference-sh/skills) | `remotion-render` — Render Remotion (React/TSX) compositions to MP4 via inference.sh | `npx skills add inference-sh/skills --skill remotion-render` |
 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | `remotion` — Stitch + Remotion video production | `npx skills add google-labs-code/stitch-skills --skill remotion` |
 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) 🔺 Official | `hyperframes` — Make, edit, animate and render videos written in HTML/CSS with HyperFrames (launch films, explainers, captions, charts, title cards) | `npx skills add heygen-com/hyperframes --skill hyperframes` |
 
