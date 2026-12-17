@@ -15,6 +15,7 @@ A curated list of frontend-related Agent Skills repositories that include a `SKI
 - [Animation](#animation)
 - [Testing](#testing)
 - [Code Quality](#code-quality)
+- [TypeScript](#typescript)
 - [Build Tools](#build-tools)
 - [Video](#video)
 - [Auth](#auth)
@@ -114,7 +115,7 @@ npx skills add <owner/repo> --all
 |---|---|---|
 | [solidjs/solid](https://github.com/solidjs/solid) 🔺 Official | `solid-2.0`, `reactivity-diagnostics`, `server-components`, `agent-loops` — Solid 2.0 primer for agents (the API differs from Solid 1.x and from React), fixes for dev diagnostic codes like `STRICT_READ_UNTRACKED`, server component and slot rules for `@solidjs/web`, verifying generated code with `@solidjs/diagnostics` artifacts | `npx skills add solidjs/solid --skill solid-2.0` |
 
-> 📌 Targets Solid 2.0. The skills also ship inside the `solid-js` npm package (`node_modules/solid-js/skills/`).
+> 📌 Targets Solid 2.0. The `solid-2.0` primer also ships inside the `solid-js` npm package (`node_modules/solid-js/skills/solid-2.0/`).
 
 ### TanStack
 
@@ -199,6 +200,17 @@ npx skills add <owner/repo> --all
 | [sanyuan0704/sanyuan-skills](https://github.com/sanyuan0704/sanyuan-skills) | `code-review-expert` — Comprehensive code review with SOLID principles, security scan (XSS, injection, SSRF), performance (N+1, caching), error handling; P0–P3 severity, confirms with user before fixes | `npx skills add sanyuan0704/sanyuan-skills --path skills/code-review-expert` |
 | [awesome-skills/code-review-skill](https://github.com/awesome-skills/code-review-skill) | `code-review-skill` — 11+ language/framework guides (React 19, Vue 3.5, TypeScript, Java, Go, Rust, C/C++, CSS, architecture, performance); four-phase review process; 6-tier severity labels (blocking → praise); progressive loading (~190 lines core + on-demand references) | `git clone https://github.com/awesome-skills/code-review-skill ~/.claude/skills/code-review-skill` |
 | [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist) | `frontend-checklist-global` — Audit a frontend codebase against the full Front-End Checklist rule corpus (HTML, CSS, JavaScript, React/Next.js, accessibility, performance, SEO, security, images, privacy, i18n, testing) through one entry point; ~390 single-rule skills (e.g. `https`, `accessible-tables`) can be installed on their own | `npx skills add thedaviddias/Front-End-Checklist --skill frontend-checklist-global` |
+
+---
+
+## TypeScript
+
+| Repository | Skill | Install |
+|---|---|---|
+| [bmad-labs/skills](https://github.com/bmad-labs/skills) | `typescript-clean-code` — TypeScript clean code patterns, architecture conventions, refactoring guidelines, and PR review principles | `npx skills add bmad-labs/skills --skill typescript-clean-code` |
+| [bmad-labs/skills](https://github.com/bmad-labs/skills) | `typescript-unit-testing` — TS/NestJS unit testing with Jest, DeepMocked, mongodb-memory-server, pg-mem, Kafka, and Redis | `npx skills add bmad-labs/skills --skill typescript-unit-testing` |
+| [bmad-labs/skills](https://github.com/bmad-labs/skills) | `typescript-e2e-testing` — TypeScript E2E testing strategy and TDD workflow | `npx skills add bmad-labs/skills --skill typescript-e2e-testing` |
+| [SpillwaveSolutions/mastering-typescript-skill](https://github.com/SpillwaveSolutions/mastering-typescript-skill) | `mastering-typescript` — Enterprise-grade TypeScript 5.9+: generics, mapped types, conditional types, satisfies operator, Zod validation, React + NestJS integration, modern toolchain (Vite 7, pnpm, ESLint 9) | `npx skills add SpillwaveSolutions/mastering-typescript-skill --skill mastering-typescript` |
 
 ---
 
