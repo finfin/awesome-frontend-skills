@@ -53,12 +53,14 @@ npx skills add <owner/repo> --all
 | 儲存庫 | 技能 | 安裝指令 |
 |---|---|---|
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | `frontend-ui-engineering` — 元件架構、設計系統、狀態管理、響應式設計、WCAG 2.1 AA 無障礙設計；建立或修改使用者介面時自動觸發 | `npx skills add addyosmani/agent-skills --skill frontend-ui-engineering` |
+| [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) | `modern-web-guidance` — Chrome 團隊維護、可搜尋的現代 Web 平台最佳實踐，涵蓋 HTML/CSS/前端 JS（dialog/popover、anchor positioning、container queries、view transitions、表單、Core Web Vitals、無障礙）；避免 AI 寫出過時的寫法 | `npx skills add GoogleChrome/modern-web-guidance --skill modern-web-guidance` |
 
 ### React
 
 | 儲存庫 | 技能 | 安裝指令 |
 |---|---|---|
 | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) 🔺 官方 | `vercel-react-best-practices` — 62 條規則、8 大類（消除 waterfall、bundle 最佳化、Server Side 效能、re-render 最佳化等） | `npx skills add vercel-labs/agent-skills --skill vercel-react-best-practices` |
+| [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | `vercel-composition-patterns` — 可擴充的 React 組合模式：用 compound components、render props、context provider 取代越長越多的 boolean props；可重用的元件 API；React 19 API 變更 | `npx skills add vercel-labs/agent-skills --skill vercel-composition-patterns` |
 | [millionco/react-doctor](https://github.com/millionco/react-doctor) | `react-doctor` — 掃描 React codebase 的安全性、效能、正確性與架構問題，輸出 0-100 分診斷報告（`npx react-doctor@latest . --verbose --diff`） | `npx skills add millionco/react-doctor --skill react-doctor` |
 | [wshobson/agents](https://github.com/wshobson/agents) | `react-state-management` — React 狀態管理完整指南：Zustand、Redux Toolkit、Jotai、React Query、URL State 選型決策與模式 | `npx skills add wshobson/agents --skill react-state-management` |
 | [softaworks/agent-toolkit](https://github.com/softaworks/agent-toolkit) | `react-dev` — React 19 TypeScript 型別安全指南（元件模式、事件處理、hooks 型別、泛型元件、Server Components、TanStack Router 整合） | `npx skills add softaworks/agent-toolkit --skill react-dev` |
@@ -67,23 +69,19 @@ npx skills add <owner/repo> --all
 
 | 儲存庫 | 技能 | 安裝指令 |
 |---|---|---|
-| [analogjs/angular-skills](https://github.com/analogjs/angular-skills) 🔺 官方 | `angular-component` — Standalone 元件、Signal inputs/outputs、OnPush、host bindings | `npx skills add analogjs/angular-skills --skill angular-component` |
-|  | `angular-signals` — Signal 狀態管理、computed、effect、Signal Forms | `npx skills add analogjs/angular-skills --skill angular-signals` |
-|  | `angular-forms` — Schema-based 驗證、欄位狀態管理、反應式模式 | `npx skills add analogjs/angular-skills --skill angular-forms` |
-|  | `angular-routing` — 路由設定、guards、resolvers | `npx skills add analogjs/angular-skills --skill angular-routing` |
-|  | `angular-http` — HttpClient、interceptors、錯誤處理 | `npx skills add analogjs/angular-skills --skill angular-http` |
-|  | `angular-di` — inject()、injection tokens、provider 設定、階層式 DI | `npx skills add analogjs/angular-skills --skill angular-di` |
+| [angular/skills](https://github.com/angular/skills) 🔺 官方 | `angular-developer` — Angular 程式碼產生與架構指引：signals（linkedSignal、resource、httpResource）、表單、DI、路由、SSR/hydration、無障礙、樣式、測試、CLI 工具 | `npx skills add angular/skills --skill angular-developer` |
+|  | `angular-new-app` — 以 Angular CLI 建立採用現代預設值的新專案 | `npx skills add angular/skills --skill angular-new-app` |
 
-> 📌 官方 skill 主要針對 Angular v20+。
+> 📌 由 Angular 官方團隊維護；提供建議前會先確認專案的 Angular 版本。
 
 ### Vue 🆕
 
 | 儲存庫 | 技能 | 安裝指令 |
 |---|---|---|
-| [hyf0/vue-skills](https://github.com/hyf0/vue-skills) | `vue-best-practices` — Vue 開發最佳實踐 | `npx skills add hyf0/vue-skills --skill vue-best-practices` |
+| [vuejs-ai/skills](https://github.com/vuejs-ai/skills) | `vue-best-practices` — Vue 開發最佳實踐 | `npx skills add vuejs-ai/skills --skill vue-best-practices` |
 | [antfu/skills](https://github.com/antfu/skills) | `vue` — Vue 開發技能（Anthony Fu 維護） | `npx skills add antfu/skills --skill vue` |
-| [hyf0/vue-skills](https://github.com/hyf0/vue-skills) | `vue-debug-guides` — Vue 除錯指南 | `npx skills add hyf0/vue-skills --skill vue-debug-guides` |
-| [antfu/skills](https://github.com/antfu/skills) | `vueuse-functions` — VueUse 組合式函數最佳實踐 | `npx skills add antfu/skills --skill vueuse-functions` |
+| [vuejs-ai/skills](https://github.com/vuejs-ai/skills) | `vue-debug-guides` — Vue 除錯指南 | `npx skills add vuejs-ai/skills --skill vue-debug-guides` |
+| [vueuse/skills](https://github.com/vueuse/skills) 🔺 官方 | `vueuse-functions` — VueUse 組合式函數最佳實踐 | `npx skills add vueuse/skills --skill vueuse-functions` |
 | [vuejs-ai/skills](https://github.com/vuejs-ai/skills) | `vue-pinia-best-practices` — Pinia 狀態管理最佳實踐 | `npx skills add vuejs-ai/skills --skill vue-pinia-best-practices` |
 | [vuejs-ai/skills](https://github.com/vuejs-ai/skills) | `create-adaptable-composable` — 可複用 composable 設計模式 | `npx skills add vuejs-ai/skills --skill create-adaptable-composable` |
 
@@ -93,7 +91,7 @@ npx skills add <owner/repo> --all
 
 | 儲存庫 | 技能 | 安裝指令 |
 |---|---|---|
-| [vercel-labs/next-skills](https://github.com/vercel-labs/next-skills) 🔺 官方 | `next-best-practices` — Next.js 15+ 檔案慣例、RSC 邊界、async params、Runtime 選擇、水合錯誤、Suspense 等 | `npx skills add vercel-labs/next-skills` |
+| [vercel/next.js](https://github.com/vercel/next.js/tree/canary/skills) 🔺 官方 | `next-performance`、`next-cache-components-adoption`、`next-cache-components-optimizer`、`next-partial-prefetching-adoption`、`next-partial-prefetching-optimizer`、`next-bundle-optimizer`、`next-dev-loop` — 隨 Next.js 原始碼發佈的工作流程技能：診斷慢速路由、導入 Cache Components 與 Partial Prefetching、縮減 client bundle、在執行中的 App 驗證修改 | `npx skills add vercel/next.js` |
 | [wshobson/agents](https://github.com/wshobson/agents) | `nextjs-app-router-patterns` — App Router 完整模式：Server Components、Server Actions、Parallel Routes、Streaming、Route Handlers | `npx skills add wshobson/agents --skill nextjs-app-router-patterns` |
 
 ### Nuxt 🆕
@@ -111,7 +109,15 @@ npx skills add <owner/repo> --all
 | 儲存庫 | 技能 | 安裝指令 |
 |---|---|---|
 | [sveltejs/ai-tools](https://github.com/sveltejs/ai-tools) 🔺 官方 | `svelte-code-writer` — Svelte 程式碼生成（官方團隊維護） | `npx skills add sveltejs/ai-tools --skill svelte-code-writer` |
-| [claude-skills/sveltekit-svelte5-tailwind-skill](https://github.com/claude-skills/sveltekit-svelte5-tailwind-skill) | `sveltekit-svelte5-tailwind` — SvelteKit 2 + Svelte 5 + Tailwind CSS v4 完整整合技能 | `npx skills add claude-skills/sveltekit-svelte5-tailwind-skill` |
+|  | `svelte-core-bestpractices` — 撰寫快速、穩健、現代 Svelte 程式碼的指引：反應性、事件處理、樣式、函式庫整合 | `npx skills add sveltejs/ai-tools --skill svelte-core-bestpractices` |
+
+### Solid
+
+| 儲存庫 | 技能 | 安裝指令 |
+|---|---|---|
+| [solidjs/solid](https://github.com/solidjs/solid) 🔺 官方 | `solid-2.0`、`reactivity-diagnostics`、`server-components`、`agent-loops` — 給 agent 的 Solid 2.0 入門（API 與 Solid 1.x、React 都不同）、`STRICT_READ_UNTRACKED` 等開發期診斷碼的修法、`@solidjs/web` 的 server component 與 slot 規則、用 `@solidjs/diagnostics` 產出的 artifact 驗證生成的程式碼 | `npx skills add solidjs/solid --skill solid-2.0` |
+
+> 📌 以 Solid 2.0 為準。`solid-2.0` 入門技能也隨 `solid-js` npm 套件發佈（`node_modules/solid-js/skills/solid-2.0/`）。
 
 ### TanStack
 
@@ -124,7 +130,7 @@ npx skills add <owner/repo> --all
 
 | 儲存庫 | 技能 | 安裝指令 |
 |---|---|---|
-| [remix-run/agent-skills](https://github.com/remix-run/agent-skills) 🔺 官方 | `react-router-framework-mode` — 全端框架模式（loaders、actions、middleware） | `npx skills add remix-run/agent-skills --skill react-router-framework-mode` |
+| [remix-run/react-router](https://github.com/remix-run/react-router) 🔺 官方 | `react-router` — React Router 的 Framework、Data、Declarative 與 RSC 模式：路由、loaders、actions、表單、fetchers、pending UI、SSR/SPA/預先渲染、middleware、版本升級 | `npx skills add remix-run/react-router --skill react-router` |
 
 ---
 
@@ -135,8 +141,10 @@ npx skills add <owner/repo> --all
 | [shadcn/ui](https://ui.shadcn.com/docs/skills) 🔺 官方 | `shadcn` — 偵測專案設定（isRSC、Tailwind 版本、iconLibrary）、嚴格組合規則（FieldGroup、語義色彩、gap 排版、icon `data-icon`）、CLI 工作流程 | `npx shadcn@latest add skills` |
 | [wshobson/agents](https://github.com/wshobson/agents) | `tailwind-design-system` — Tailwind v4 CSS-first 設計系統（`@theme` 配置、CVA 元件、Compound Components、暗黑模式、原生 CSS 動畫） | `npx skills add wshobson/agents --skill tailwind-design-system` |
 | [giuseppe-trisciuoglio/developer-kit](https://github.com/giuseppe-trisciuoglio/developer-kit) | `shadcn-ui` — shadcn/ui 完整使用指南（Radix UI、Zod 表單驗證、圖表、受控元件） | `npx skills add giuseppe-trisciuoglio/developer-kit --skill shadcn-ui` |
-| [jezweb/claude-skills](https://github.com/jezweb/claude-skills) | `tailwind-v4-shadcn` — Tailwind v4 + shadcn/ui 整合 | `npx skills add jezweb/claude-skills --skill tailwind-v4-shadcn` |
+| [jezweb/claude-skills](https://github.com/jezweb/claude-skills) | `tailwind-theme-builder` — Tailwind v4 + shadcn/ui 主題設定：以 `@theme inline` 設定 CSS 變數、暗黑模式切換、v3 → v4 遷移問題排除（僅支援 Claude Code） | `npx skills add jezweb/claude-skills --skill tailwind-theme-builder` |
 | [vercel/components.build](https://github.com/vercel/components.build) 🔺 官方 | `building-components` — Vercel 元件建構指南 | `npx skills add vercel/components.build --skill building-components` |
+| [mui/material-ui](https://github.com/mui/material-ui) 🔺 官方 | `material-ui-styling`、`material-ui-theming`、`material-ui-nextjs`、`material-ui-tailwind` — MUI 官方指引：sx、styled 與 theme overrides 的選擇、createTheme/colorSchemes/CSS 變數、Next.js App Router 整合、Tailwind v4 cascade layers | `npx skills add mui/material-ui --skill material-ui-styling` |
+| [chakra-ui/chakra-ui](https://github.com/chakra-ui/chakra-ui) 🔺 官方 | `chakra-ui-builder`、`chakra-ui-migrate`、`chakra-ui-refactor` — 以 Chakra UI v3 建立元件與主題（tokens、semantic tokens、recipes）、v2 → v3 遷移、把 Tailwind/CSS Modules/styled-components 程式碼轉成 Chakra | `npx skills add chakra-ui/chakra-ui --skill chakra-ui-builder` |
 
 ---
 
@@ -145,10 +153,14 @@ npx skills add <owner/repo> --all
 | 儲存庫 | 技能 | 安裝指令 |
 |---|---|---|
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | `ui-ux-pro-max` — 含 50+ 風格、161 色彩組合、57 字型配對、99 UX 準則、25 圖表類型，支援 `--design-system`/`--domain`/`--stack` 查詢 | `npx skills add nextlevelbuilder/ui-ux-pro-max-skill` |
-| [supercent-io/skills-template](https://github.com/supercent-io/skills-template) | `frontend-design-system` — 前端設計系統建構指引 | `npx skills add supercent-io/skills-template --skill frontend-design-system` |
 | [github/awesome-copilot](https://github.com/github/awesome-copilot) | `web-design-reviewer` — 網頁設計審查與回饋 | `npx skills add github/awesome-copilot --skill web-design-reviewer` |
-| [kimny1143/claude-code-template](https://github.com/kimny1143/claude-code-template) | `ui-ux-pro-max` — UI/UX 設計最佳實踐 | `npx skills add kimny1143/claude-code-template --skill ui-ux-pro-max` |
-| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | `frontend-design` — Anthropic 官方 frontend-design 強化版，內建排版、色彩、版面、動態的精選反模式，引導 AI 產出獨特、具生產品質的 UI | `npx skills add pbakaus/impeccable --skill frontend-design` |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | `impeccable` — 給 coding agent 的設計詞彙：設計、改版、評論、稽核、打磨或加上動態（網站、儀表板、App UI、元件、原生畫面、DESIGN.md），內建避免 AI 罐頭 UI 的精選反模式 | `npx skills add pbakaus/impeccable --skill impeccable` |
+| [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide) 🔺 官方 | `figma-design-to-code`、`figma-implement-motion`、`figma-code-connect`、`figma-generate-library` — Figma 官方 MCP 技能：把 Figma 設計實作成程式碼、把 Figma 動態轉成正式動畫程式碼、用 Code Connect 對應元件、從 codebase 建立 Figma 設計系統 | `npx skills add figma/mcp-server-guide --skill figma-design-to-code` |
+| [anthropics/skills](https://github.com/anthropics/skills) | `frontend-design` — Anthropic 的視覺設計技能：決定美學方向、字體排印，做出不像罐頭模板的設計選擇 | `npx skills add anthropics/skills --skill frontend-design` |
+| [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | `web-design-guidelines` — 依 Vercel Web Interface Guidelines 審查 UI 程式碼（無障礙、UX、互動細節） | `npx skills add vercel-labs/agent-skills --skill web-design-guidelines` |
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | `design-taste-frontend` — 反 AI 罐頭感的前端技能：藝術指導、真實圖像、一致的視覺系統，並以瀏覽器檢查取代套版頁面 | `npx skills add Leonxlnx/taste-skill --skill design-taste-frontend` |
+| [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | `hallmark` — 反 AI 罐頭感的設計技能，讓新網站與新頁面看起來是設計過的、不是生成的；另有 `redesign <path>`、`audit <path>` 模式；內建靜態檢查，有 Puppeteer 與 Chrome 時再加上瀏覽器檢查 | `npx skills add Nutlope/hallmark --skill hallmark` |
+| [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | `better-interface`、`better-ui`、`better-accessibility`、`interface-review` — Jakub Krehel 的介面技能：一次跨無障礙、版面、文案、字體排印、色彩、UI 打磨、動態的排序報告；圓角、視覺對齊、陰影、icon 狀態的精確數值；依 WCAG 2.2 修正鍵盤、焦點與 ARIA；檢查 branch 或 PR 帶進來的介面退步（另有 `better-typography`、`better-colors`、`better-motion` 等） | `npx skills add jakubkrehel/skills --skill better-interface` |
 
 ---
 
@@ -159,6 +171,9 @@ npx skills add <owner/repo> --all
 | [cloudai-x/threejs-skills](https://github.com/cloudai-x/threejs-skills) | `threejs-animation` — Three.js 動畫系統（AnimationClip、AnimationMixer、骨骼動畫、Morph Target、動畫混合） | `npx skills add cloudai-x/threejs-skills --skill threejs-animation` |
 | [mblode/agent-skills](https://github.com/mblode/agent-skills) | `ui-animation` — UI 動畫規範：僅使用 `transform`/`opacity`、200-300ms 時機、prefers-reduced-motion、CSS-first 原則 | `npx skills add mblode/agent-skills --skill ui-animation` |
 | [patricio0312rev/skills](https://github.com/patricio0312rev/skills) | `framer-motion-animator` — Framer Motion 完整動畫開發（variants、stagger、page transitions、scroll、gesture、a11y） | `npx skills add patricio0312rev/skills --skill framer-motion-animator` |
+| [greensock/gsap-skills](https://github.com/greensock/gsap-skills) 🔺 官方 | `gsap-core`、`gsap-timeline`、`gsap-scrolltrigger`、`gsap-plugins`、`gsap-react`、`gsap-frameworks`、`gsap-performance`、`gsap-utils` — GSAP 官方技能：tween 與 easing、timeline、ScrollTrigger、外掛（Flip、Draggable、ScrollSmoother）、React `useGSAP`、Vue/Svelte 生命週期、效能 | `npx skills add greensock/gsap-skills` |
+| [emilkowalski/skills](https://github.com/emilkowalski/skills) | `emil-design-eng`、`animate`、`review-animations`、`improve-animations`、`animation-performance`、`interrupt-ui` — Emil Kowalski 的設計工程技能：UI 打磨與互動細節、做出手感對的動畫、動態程式碼審查與稽核、影格預算內的效能、可中斷的動畫 | `npx skills add emilkowalski/skills --skill emil-design-eng` |
+| [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | `vercel-react-view-transitions` — React View Transition API（`<ViewTransition>`、`addTransitionType`、view-transition 偽元素）：頁面與路由轉場、共享元素、進出場、列表重新排序、Next.js 整合 | `npx skills add vercel-labs/agent-skills --skill vercel-react-view-transitions` |
 
 ---
 
@@ -176,7 +191,10 @@ npx skills add <owner/repo> --all
 | [microsoft/playwright-cli](https://github.com/microsoft/playwright-cli) 🔺 官方 | `playwright-cli` — Microsoft 官方 Playwright CLI 技能 | `npx skills add microsoft/playwright-cli --skill playwright-cli` |
 | [wshobson/agents](https://github.com/wshobson/agents) | `e2e-testing-patterns` — E2E 測試模式與最佳實踐 | `npx skills add wshobson/agents --skill e2e-testing-patterns` |
 | [LambdaTest/agent-skills](https://github.com/LambdaTest/agent-skills) 🔺 官方 | Selenium、Playwright、Cypress、WebdriverIO、Puppeteer 等多框架測試技能 | `cp -r agent-skills/playwright-skill .claude/skills/` |
-| [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills) | `web-quality` — 基於 Lighthouse 和 Core Web Vitals 的網頁品質優化（效能、無障礙 WCAG 2.2、SEO、最佳實踐，150+ 審查規則）；支援 React、Vue、Angular、Svelte、Next.js、Nuxt、Astro | `npx skills add addyosmani/web-quality-skills` |
+| [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills) | `web-quality-audit` — 以證據為本、基於 Lighthouse 和 Core Web Vitals 的網頁品質稽核（效能、無障礙 WCAG 2.2、SEO、最佳實踐、agentic browsing）；另有 `performance`、`core-web-vitals`、`accessibility`、`seo`、`best-practices` 子技能 | `npx skills add addyosmani/web-quality-skills` |
+| [cloudflare/skills](https://github.com/cloudflare/skills) | `web-perf` — 從 Chrome DevTools trace 稽核、診斷並優化載入與互動效能、Core Web Vitals、Lighthouse 效能分數（需要 Chrome DevTools MCP） | `npx skills add cloudflare/skills --skill web-perf` |
+| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) 🔺 官方 | `chrome-devtools`、`a11y-debugging`、`debug-optimize-lcp`、`memory-leak-debugging`、`chrome-devtools-cli` — Chrome DevTools MCP 官方技能：除錯與瀏覽器自動化、依 web.dev 指引做無障礙稽核、LCP 診斷與優化、追查記憶體洩漏 | `npx skills add ChromeDevTools/chrome-devtools-mcp --skill chrome-devtools` |
+| [storybookjs/skills](https://github.com/storybookjs/skills) 🔺 官方 | `write-stories`、`test-stories`、`ui-review`、`component-docs`、`storybook-setup`、`storybook-upgrade` — Storybook 官方技能：撰寫 story 的規則（狀態、play functions、mock）、含無障礙檢查的 story 測試、視覺化 UI 審查頁、元件文件查詢、安裝設定與升級 | `npx skills add storybookjs/skills --skill write-stories` |
 
 ---
 
@@ -186,6 +204,7 @@ npx skills add <owner/repo> --all
 |---|---|---|
 | [sanyuan0704/sanyuan-skills](https://github.com/sanyuan0704/sanyuan-skills) | `code-review-expert` — 涵蓋 SOLID 原則、資安掃描（XSS、注入、SSRF）、效能（N+1、快取）、錯誤處理的完整程式碼審查；P0-P3 嚴重度，修復前向使用者確認 | `npx skills add sanyuan0704/sanyuan-skills --path skills/code-review-expert` |
 | [awesome-skills/code-review-skill](https://github.com/awesome-skills/code-review-skill) | `code-review-skill` — 11+ 語言/框架指南（React 19、Vue 3.5、TypeScript、Java、Go、Rust、C/C++、CSS、架構、效能）；四階段審查流程；6 級嚴重度標籤（blocking → praise）；漸進式載入（核心約 190 行 + 按需加載參考文件） | `git clone https://github.com/awesome-skills/code-review-skill ~/.claude/skills/code-review-skill` |
+| [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist) | `frontend-checklist-global` — 用單一入口，依 Front-End Checklist 完整規則庫稽核前端 codebase（HTML、CSS、JavaScript、React/Next.js、無障礙、效能、SEO、資安、圖片、隱私、i18n、測試）；另有約 390 個單條規則技能（如 `https`、`accessible-tables`）可個別安裝 | `npx skills add thedaviddias/Front-End-Checklist --skill frontend-checklist-global` |
 
 ---
 
@@ -216,10 +235,9 @@ npx skills add <owner/repo> --all
 
 | 儲存庫 | 技能 | 安裝指令 |
 |---|---|---|
-| [remotion-dev/skills](https://github.com/remotion-dev/skills) 🔺 官方 | `remotion` — React 影片製作（28 條規則：動畫、字幕、3D、音訊、圖表） | `npx skills add remotion-dev/skills` |
-| [inferen-sh/skills](https://github.com/inferen-sh/skills) | `remotion-render` — Remotion 影片渲染最佳實踐（36.8K 安裝） | `npx skills add inferen-sh/skills --skill remotion-render` |
+| [remotion-dev/skills](https://github.com/remotion-dev/skills) 🔺 官方 | `remotion-best-practices` — React 影片製作；作為入口，導向各個 Remotion 官方技能（建立專案、markup 與動畫、字幕、地圖、渲染、Studio、升級） | `npx skills add remotion-dev/skills` |
 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | `remotion` — Stitch + Remotion 影片製作 | `npx skills add google-labs-code/stitch-skills --skill remotion` |
-| [supercent-io/skills-template](https://github.com/supercent-io/skills-template) | `remotion-video-production` — Remotion 影片製作範本 | `npx skills add supercent-io/skills-template --skill remotion-video-production` |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) 🔺 官方 | `hyperframes` — 用 HyperFrames 以 HTML/CSS 製作、編輯、加上動畫並渲染影片（產品發表片、解說影片、字幕、圖表、標題卡） | `npx skills add heygen-com/hyperframes --skill hyperframes` |
 
 ---
 
@@ -231,7 +249,7 @@ npx skills add <owner/repo> --all
 | [clerk/skills](https://github.com/clerk/skills) 🔺 官方 | `clerk-nextjs-patterns` — Clerk + Next.js 認證整合模式（3.7K 安裝） | `npx skills add clerk/skills --skill clerk-nextjs-patterns` |
 |  | `clerk` — Clerk 核心認證功能 | `npx skills add clerk/skills --skill clerk` |
 |  | `clerk-setup` — Clerk 初始設定 | `npx skills add clerk/skills --skill clerk-setup` |
-| [auth0/agent-skills](https://github.com/auth0/agent-skills) 🔺 官方 | `auth0-react`、`auth0-nextjs`、`auth0-angular`、`auth0-vue`、`auth0-react-native`、`auth0-mfa` | `npx skills add auth0/agent-skills --skill auth0-react` |
+| [auth0/agent-skills](https://github.com/auth0/agent-skills) 🔺 官方 | `auth0` — 單一 Auth0 技能（取代原本依框架拆分的技能）：登入登出、session 與 token、路由與 API 保護、MFA、passkeys、SSO、Organizations、RBAC、Universal Login | `npx skills add auth0/agent-skills --skill auth0` |
 
 ---
 
@@ -239,9 +257,9 @@ npx skills add <owner/repo> --all
 
 | 儲存庫 | 技能 | 安裝指令 |
 |---|---|---|
-| [prisma/skills](https://github.com/prisma/skills) 🔺 官方 | `prisma-cli`、`prisma-client-api`、`prisma-upgrade-v7`、`prisma-database-setup`、`prisma-postgres` | `npx skills add prisma/skills` |
+| [prisma/skills](https://github.com/prisma/skills) 🔺 官方 | `prisma-cli`、`prisma-client-api`、`prisma-upgrade-v7`、`prisma-orm-setup`、`prisma-postgres-setup` | `npx skills add prisma/skills` |
 | [supabase/agent-skills](https://github.com/supabase/agent-skills) 🔺 官方 | Postgres 最佳實踐、Edge Functions、RLS（34.7K 安裝） | `npx skills add supabase/agent-skills` |
-| [convex-dev/agent-skills](https://github.com/convex-dev/agent-skills) 🔺 官方 | Convex 即時資料庫最佳實踐 | `npx skills add convex-dev/agent-skills` |
+| [convex/agent-skills](https://github.com/convex/agent-skills) 🔺 官方 | Convex 即時資料庫最佳實踐 | `npx skills add convex/agent-skills` |
 
 ---
 
@@ -250,8 +268,9 @@ npx skills add <owner/repo> --all
 | 儲存庫 | 技能 | 安裝指令 |
 |---|---|---|
 | [callstackincubator/agent-skills](https://github.com/callstackincubator/agent-skills) 🔺 官方 | `react-native-best-practices` — 16 規則、7 章節（效能、架構、平台特定） | `npx skills add callstackincubator/agent-skills --skill react-native-best-practices` |
-| [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) 🔺 官方 | `react-native-best-practices` — Vercel 版 RN 最佳實踐 | `npx skills add vercel-labs/agent-skills --skill react-native-best-practices` |
+| [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) 🔺 官方 | `vercel-react-native-skills` — Vercel 版 React Native 與 Expo 最佳實踐（列表效能、動畫、原生模組） | `npx skills add vercel-labs/agent-skills --skill vercel-react-native-skills` |
 | [expo/skills](https://github.com/expo/skills) 🔺 官方 | Expo 開發最佳實踐 | `npx skills add expo/skills` |
+| [software-mansion-labs/skills](https://github.com/software-mansion-labs/skills) 🔺 官方 | `react-native-best-practices` — Software Mansion 針對 New Architecture 的正式環境 React Native / Expo 指引，含 Reanimated 動畫、Gesture Handler、worklets 多執行緒、SVG、音訊與裝置端 AI 子指南 | `npx skills add software-mansion-labs/skills --skill react-native-best-practices` |
 
 ---
 
