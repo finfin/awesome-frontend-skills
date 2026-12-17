@@ -60,6 +60,7 @@ npx skills add <owner/repo> --all
 | 儲存庫 | 技能 | 安裝指令 |
 |---|---|---|
 | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) 🔺 官方 | `vercel-react-best-practices` — 62 條規則、8 大類（消除 waterfall、bundle 最佳化、Server Side 效能、re-render 最佳化等） | `npx skills add vercel-labs/agent-skills --skill vercel-react-best-practices` |
+| [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | `vercel-composition-patterns` — 可擴充的 React 組合模式：用 compound components、render props、context provider 取代越長越多的 boolean props；可重用的元件 API；React 19 API 變更 | `npx skills add vercel-labs/agent-skills --skill vercel-composition-patterns` |
 | [millionco/react-doctor](https://github.com/millionco/react-doctor) | `react-doctor` — 掃描 React codebase 的安全性、效能、正確性與架構問題，輸出 0-100 分診斷報告（`npx react-doctor@latest . --verbose --diff`） | `npx skills add millionco/react-doctor --skill react-doctor` |
 | [wshobson/agents](https://github.com/wshobson/agents) | `react-state-management` — React 狀態管理完整指南：Zustand、Redux Toolkit、Jotai、React Query、URL State 選型決策與模式 | `npx skills add wshobson/agents --skill react-state-management` |
 | [softaworks/agent-toolkit](https://github.com/softaworks/agent-toolkit) | `react-dev` — React 19 TypeScript 型別安全指南（元件模式、事件處理、hooks 型別、泛型元件、Server Components、TanStack Router 整合） | `npx skills add softaworks/agent-toolkit --skill react-dev` |
@@ -158,6 +159,8 @@ npx skills add <owner/repo> --all
 | [anthropics/skills](https://github.com/anthropics/skills) | `frontend-design` — Anthropic 的視覺設計技能：決定美學方向、字體排印，做出不像罐頭模板的設計選擇 | `npx skills add anthropics/skills --skill frontend-design` |
 | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | `web-design-guidelines` — 依 Vercel Web Interface Guidelines 審查 UI 程式碼（無障礙、UX、互動細節） | `npx skills add vercel-labs/agent-skills --skill web-design-guidelines` |
 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | `design-taste-frontend` — 反 AI 罐頭感的前端技能：藝術指導、真實圖像、一致的視覺系統，並以瀏覽器檢查取代套版頁面 | `npx skills add Leonxlnx/taste-skill --skill design-taste-frontend` |
+| [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | `hallmark` — 反 AI 罐頭感的設計技能，讓新網站與新頁面看起來是設計過的、不是生成的；另有 `redesign <path>`、`audit <path>` 模式；內建靜態檢查，有 Puppeteer 與 Chrome 時再加上瀏覽器檢查 | `npx skills add Nutlope/hallmark --skill hallmark` |
+| [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | `better-interface`、`better-ui`、`better-accessibility`、`interface-review` — Jakub Krehel 的介面技能：一次跨無障礙、版面、文案、字體排印、色彩、UI 打磨、動態的排序報告；圓角、視覺對齊、陰影、icon 狀態的精確數值；依 WCAG 2.2 修正鍵盤、焦點與 ARIA；檢查 branch 或 PR 帶進來的介面退步（另有 `better-typography`、`better-colors`、`better-motion` 等） | `npx skills add jakubkrehel/skills --skill better-interface` |
 
 ---
 
@@ -189,6 +192,7 @@ npx skills add <owner/repo> --all
 | [wshobson/agents](https://github.com/wshobson/agents) | `e2e-testing-patterns` — E2E 測試模式與最佳實踐 | `npx skills add wshobson/agents --skill e2e-testing-patterns` |
 | [LambdaTest/agent-skills](https://github.com/LambdaTest/agent-skills) 🔺 官方 | Selenium、Playwright、Cypress、WebdriverIO、Puppeteer 等多框架測試技能 | `cp -r agent-skills/playwright-skill .claude/skills/` |
 | [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills) | `web-quality-audit` — 以證據為本、基於 Lighthouse 和 Core Web Vitals 的網頁品質稽核（效能、無障礙 WCAG 2.2、SEO、最佳實踐、agentic browsing）；另有 `performance`、`core-web-vitals`、`accessibility`、`seo`、`best-practices` 子技能 | `npx skills add addyosmani/web-quality-skills` |
+| [cloudflare/skills](https://github.com/cloudflare/skills) | `web-perf` — 從 Chrome DevTools trace 稽核、診斷並優化載入與互動效能、Core Web Vitals、Lighthouse 效能分數（需要 Chrome DevTools MCP） | `npx skills add cloudflare/skills --skill web-perf` |
 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) 🔺 官方 | `chrome-devtools`、`a11y-debugging`、`debug-optimize-lcp`、`memory-leak-debugging`、`chrome-devtools-cli` — Chrome DevTools MCP 官方技能：除錯與瀏覽器自動化、依 web.dev 指引做無障礙稽核、LCP 診斷與優化、追查記憶體洩漏 | `npx skills add ChromeDevTools/chrome-devtools-mcp --skill chrome-devtools` |
 | [storybookjs/skills](https://github.com/storybookjs/skills) 🔺 官方 | `write-stories`、`test-stories`、`ui-review`、`component-docs`、`storybook-setup`、`storybook-upgrade` — Storybook 官方技能：撰寫 story 的規則（狀態、play functions、mock）、含無障礙檢查的 story 測試、視覺化 UI 審查頁、元件文件查詢、安裝設定與升級 | `npx skills add storybookjs/skills --skill write-stories` |
 
