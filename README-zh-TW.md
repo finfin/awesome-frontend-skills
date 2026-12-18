@@ -139,6 +139,7 @@ npx skills add <owner/repo> --all
 | 儲存庫 | 技能 | 安裝指令 |
 |---|---|---|
 | [shadcn/ui](https://ui.shadcn.com/docs/skills) 🔺 官方 | `shadcn` — 偵測專案設定（isRSC、Tailwind 版本、iconLibrary）、嚴格組合規則（FieldGroup、語義色彩、gap 排版、icon `data-icon`）、CLI 工作流程 | `npx shadcn@latest add skills` |
+| [Gelatin UI](https://gelatinui.com/docs/agent-skill) 🔺 官方 | `gelatin-ui` — 搭配 Gelatin UI MCP 伺服器選擇 React 元件並檢查用法。 | `npx skills add https://gelatinui.com -a claude-code` |
 | [wshobson/agents](https://github.com/wshobson/agents) | `tailwind-design-system` — Tailwind v4 CSS-first 設計系統（`@theme` 配置、CVA 元件、Compound Components、暗黑模式、原生 CSS 動畫） | `npx skills add wshobson/agents --skill tailwind-design-system` |
 | [giuseppe-trisciuoglio/developer-kit](https://github.com/giuseppe-trisciuoglio/developer-kit) | `shadcn-ui` — shadcn/ui 完整使用指南（Radix UI、Zod 表單驗證、圖表、受控元件） | `npx skills add giuseppe-trisciuoglio/developer-kit --skill shadcn-ui` |
 | [jezweb/claude-skills](https://github.com/jezweb/claude-skills) | `tailwind-theme-builder` — Tailwind v4 + shadcn/ui 主題設定：以 `@theme inline` 設定 CSS 變數、暗黑模式切換、v3 → v4 遷移問題排除（僅支援 Claude Code） | `npx skills add jezweb/claude-skills --skill tailwind-theme-builder` |
