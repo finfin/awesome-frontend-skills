@@ -145,6 +145,7 @@ npx skills add <owner/repo> --all
 | [vercel/components.build](https://github.com/vercel/components.build) 🔺 官方 | `building-components` — Vercel 元件建構指南 | `npx skills add vercel/components.build --skill building-components` |
 | [mui/material-ui](https://github.com/mui/material-ui) 🔺 官方 | `material-ui-styling`、`material-ui-theming`、`material-ui-nextjs`、`material-ui-tailwind` — MUI 官方指引：sx、styled 與 theme overrides 的選擇、createTheme/colorSchemes/CSS 變數、Next.js App Router 整合、Tailwind v4 cascade layers | `npx skills add mui/material-ui --skill material-ui-styling` |
 | [chakra-ui/chakra-ui](https://github.com/chakra-ui/chakra-ui) 🔺 官方 | `chakra-ui-builder`、`chakra-ui-migrate`、`chakra-ui-refactor` — 以 Chakra UI v3 建立元件與主題（tokens、semantic tokens、recipes）、v2 → v3 遷移、把 Tailwind/CSS Modules/styled-components 程式碼轉成 Chakra | `npx skills add chakra-ui/chakra-ui --skill chakra-ui-builder` |
+| [bklit/bklit-ui](https://github.com/bklit/bklit-ui) 🔺 官方 | `bklit-ui`、`bklit-ui-design`、`bklit-ui-migrate`、`bklit-ui-vocabulary` — Bklit UI 動畫 React 圖表（shadcn registry、d3 + Motion、Tailwind CSS）：組合與設定圖表主題、設計指引、從其他圖表庫遷移、圖表各部位的統一名稱 | `npx skills add bklit/bklit-ui` |
 
 ---
 
