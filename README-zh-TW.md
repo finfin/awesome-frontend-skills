@@ -161,6 +161,7 @@ npx skills add <owner/repo> --all
 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | `design-taste-frontend` — 反 AI 罐頭感的前端技能：藝術指導、真實圖像、一致的視覺系統，並以瀏覽器檢查取代套版頁面 | `npx skills add Leonxlnx/taste-skill --skill design-taste-frontend` |
 | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | `hallmark` — 反 AI 罐頭感的設計技能，讓新網站與新頁面看起來是設計過的、不是生成的；另有 `redesign <path>`、`audit <path>` 模式；內建靜態檢查，有 Puppeteer 與 Chrome 時再加上瀏覽器檢查 | `npx skills add Nutlope/hallmark --skill hallmark` |
 | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | `better-interface`、`better-ui`、`better-accessibility`、`interface-review` — Jakub Krehel 的介面技能：一次跨無障礙、版面、文案、字體排印、色彩、UI 打磨、動態的排序報告；圓角、視覺對齊、陰影、icon 狀態的精確數值；依 WCAG 2.2 修正鍵盤、焦點與 ARIA；檢查 branch 或 PR 帶進來的介面退步（另有 `better-typography`、`better-colors`、`better-motion` 等） | `npx skills add jakubkrehel/skills --skill better-interface` |
+| [oscarmiranda90/uimami-skill](https://github.com/oscarmiranda90/uimami-skill) | `uimami` — 透過 MCP 比較行動介面設計參考，並在不修改程式碼的情況下檢視現有畫面。需使用 UIMAMI 帳號。 | `npx skills add oscarmiranda90/uimami-skill --skill uimami` |
 
 ---
 
