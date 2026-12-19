@@ -84,6 +84,8 @@ npx skills add <owner/repo> --all
 | [vueuse/skills](https://github.com/vueuse/skills) 🔺 官方 | `vueuse-functions` — VueUse 組合式函數最佳實踐 | `npx skills add vueuse/skills --skill vueuse-functions` |
 | [vuejs-ai/skills](https://github.com/vuejs-ai/skills) | `vue-pinia-best-practices` — Pinia 狀態管理最佳實踐 | `npx skills add vuejs-ai/skills --skill vue-pinia-best-practices` |
 | [vuejs-ai/skills](https://github.com/vuejs-ai/skills) | `create-adaptable-composable` — 可複用 composable 設計模式 | `npx skills add vuejs-ai/skills --skill create-adaptable-composable` |
+| [vuejs-ai/skills](https://github.com/vuejs-ai/skills) | `vue-router-best-practices` — Vue Router 4 模式：導覽守衛（navigation guards）、路由參數、路由與元件生命週期的互動 | `npx skills add vuejs-ai/skills --skill vue-router-best-practices` |
+| [vuejs-ai/skills](https://github.com/vuejs-ai/skills) | `vue-testing-best-practices` — 以 Vitest 與 Vue Test Utils 測試 Vue：元件測試、mock、測試模式，E2E 則用 Playwright | `npx skills add vuejs-ai/skills --skill vue-testing-best-practices` |
 
 > 📌 Vue.js 官方仍未提供 SKILL.md，但社群已有高品質技能可用。
 
@@ -145,6 +147,7 @@ npx skills add <owner/repo> --all
 | [vercel/components.build](https://github.com/vercel/components.build) 🔺 官方 | `building-components` — Vercel 元件建構指南 | `npx skills add vercel/components.build --skill building-components` |
 | [mui/material-ui](https://github.com/mui/material-ui) 🔺 官方 | `material-ui-styling`、`material-ui-theming`、`material-ui-nextjs`、`material-ui-tailwind` — MUI 官方指引：sx、styled 與 theme overrides 的選擇、createTheme/colorSchemes/CSS 變數、Next.js App Router 整合、Tailwind v4 cascade layers | `npx skills add mui/material-ui --skill material-ui-styling` |
 | [chakra-ui/chakra-ui](https://github.com/chakra-ui/chakra-ui) 🔺 官方 | `chakra-ui-builder`、`chakra-ui-migrate`、`chakra-ui-refactor` — 以 Chakra UI v3 建立元件與主題（tokens、semantic tokens、recipes）、v2 → v3 遷移、把 Tailwind/CSS Modules/styled-components 程式碼轉成 Chakra | `npx skills add chakra-ui/chakra-ui --skill chakra-ui-builder` |
+| [vercel/ai-elements](https://github.com/vercel/ai-elements) 🔺 官方 | `ai-elements` — 用 AI Elements 元件（以 shadcn/ui 為基礎）打造 AI 聊天介面：對話、訊息、工具呼叫的顯示、prompt 輸入框等 | `npx skills add vercel/ai-elements --skill ai-elements` |
 
 ---
 
@@ -174,6 +177,8 @@ npx skills add <owner/repo> --all
 | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) 🔺 官方 | `gsap-core`、`gsap-timeline`、`gsap-scrolltrigger`、`gsap-plugins`、`gsap-react`、`gsap-frameworks`、`gsap-performance`、`gsap-utils` — GSAP 官方技能：tween 與 easing、timeline、ScrollTrigger、外掛（Flip、Draggable、ScrollSmoother）、React `useGSAP`、Vue/Svelte 生命週期、效能 | `npx skills add greensock/gsap-skills` |
 | [emilkowalski/skills](https://github.com/emilkowalski/skills) | `emil-design-eng`、`animate`、`review-animations`、`improve-animations`、`animation-performance`、`interrupt-ui` — Emil Kowalski 的設計工程技能：UI 打磨與互動細節、做出手感對的動畫、動態程式碼審查與稽核、影格預算內的效能、可中斷的動畫 | `npx skills add emilkowalski/skills --skill emil-design-eng` |
 | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | `vercel-react-view-transitions` — React View Transition API（`<ViewTransition>`、`addTransitionType`、view-transition 偽元素）：頁面與路由轉場、共享元素、進出場、列表重新排序、Next.js 整合 | `npx skills add vercel-labs/agent-skills --skill vercel-react-view-transitions` |
+| [motiondivision/ai-kit](https://github.com/motiondivision/ai-kit) 🔺 官方 | `motion`、`animate`、`css-spring`、`performance-audit`、`upgrade` — Motion（前身為 Framer Motion）官方 AI Kit：以 CSS 或 Motion 在 JS/React/Vue 加上動畫、以 `linear()` 產生 CSS spring easing、MotionScore 動畫效能稽核（Motion+）、從 framer-motion 或 GSAP 升級遷移；`npx motion-ai` 會安裝 `/motion` skill，並設定由 Motion 託管、負責提供這些 skill 的 MCP 伺服器 | `npx motion-ai` |
+| [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) | `motion-design` — UI 動態設計原則：時間、easing、動作編排與迪士尼動畫原則，套用在轉場、微互動、載入狀態與捲動效果；可搭配 CSS、Framer Motion、GSAP、Lottie 等任何動畫系統 | `npx skills add LottieFiles/motion-design-skill --skill motion-design` |
 
 ---
 
@@ -195,6 +200,8 @@ npx skills add <owner/repo> --all
 | [cloudflare/skills](https://github.com/cloudflare/skills) | `web-perf` — 從 Chrome DevTools trace 稽核、診斷並優化載入與互動效能、Core Web Vitals、Lighthouse 效能分數（需要 Chrome DevTools MCP） | `npx skills add cloudflare/skills --skill web-perf` |
 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) 🔺 官方 | `chrome-devtools`、`a11y-debugging`、`debug-optimize-lcp`、`memory-leak-debugging`、`chrome-devtools-cli` — Chrome DevTools MCP 官方技能：除錯與瀏覽器自動化、依 web.dev 指引做無障礙稽核、LCP 診斷與優化、追查記憶體洩漏 | `npx skills add ChromeDevTools/chrome-devtools-mcp --skill chrome-devtools` |
 | [storybookjs/skills](https://github.com/storybookjs/skills) 🔺 官方 | `write-stories`、`test-stories`、`ui-review`、`component-docs`、`storybook-setup`、`storybook-upgrade` — Storybook 官方技能：撰寫 story 的規則（狀態、play functions、mock）、含無障礙檢查的 story 測試、視覺化 UI 審查頁、元件文件查詢、安裝設定與升級 | `npx skills add storybookjs/skills --skill write-stories` |
+| [cypress-io/ai-toolkit](https://github.com/cypress-io/ai-toolkit) 🔺 官方 | `cypress-author`、`cypress-explain`、`cypress-docs`、`cypress-tap` — Cypress 官方技能：建立、更新與修正 E2E 與元件測試（含不穩定的 flaky 測試）、解說與審查測試、查詢官方文件、用 `cypress tap` 操作 `cypress open` 工作階段來重跑 spec、檢查 log 與 DOM（另有 `cypress-cloud-cli`、`cypress-cloud-mcp`） | `npx skills add cypress-io/ai-toolkit` |
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | `browser-testing-with-devtools` — 透過 Chrome DevTools MCP 在真實瀏覽器中測試：檢查 DOM、擷取 console 錯誤、分析網路請求、效能分析，並用執行期資料驗證畫面（需要 Chrome DevTools MCP） | `npx skills add addyosmani/agent-skills --skill browser-testing-with-devtools` |
 
 ---
 
@@ -216,6 +223,7 @@ npx skills add <owner/repo> --all
 | [bmad-labs/skills](https://github.com/bmad-labs/skills) | `typescript-unit-testing` — TS/NestJS 單元測試（Jest、DeepMocked、mongodb-memory-server、pg-mem、Kafka、Redis） | `npx skills add bmad-labs/skills --skill typescript-unit-testing` |
 | [bmad-labs/skills](https://github.com/bmad-labs/skills) | `typescript-e2e-testing` — TypeScript E2E 測試策略與 TDD 流程 | `npx skills add bmad-labs/skills --skill typescript-e2e-testing` |
 | [SpillwaveSolutions/mastering-typescript-skill](https://github.com/SpillwaveSolutions/mastering-typescript-skill) | `mastering-typescript` — 企業級 TypeScript 5.9+：泛型、映射型別、條件型別、satisfies 運算子、Zod 驗證、React + NestJS 整合、現代工具鏈（Vite 7、pnpm、ESLint 9） | `npx skills add SpillwaveSolutions/mastering-typescript-skill --skill mastering-typescript` |
+| [wshobson/agents](https://github.com/wshobson/agents) | `typescript-advanced-types` — TypeScript 進階型別系統：泛型、條件型別、映射型別、樣板字面值型別與 utility types，用來寫出可重用、型別安全的型別工具 | `npx skills add wshobson/agents --skill typescript-advanced-types` |
 
 ---
 
@@ -271,6 +279,7 @@ npx skills add <owner/repo> --all
 | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) 🔺 官方 | `vercel-react-native-skills` — Vercel 版 React Native 與 Expo 最佳實踐（列表效能、動畫、原生模組） | `npx skills add vercel-labs/agent-skills --skill vercel-react-native-skills` |
 | [expo/skills](https://github.com/expo/skills) 🔺 官方 | Expo 開發最佳實踐 | `npx skills add expo/skills` |
 | [software-mansion-labs/skills](https://github.com/software-mansion-labs/skills) 🔺 官方 | `react-native-best-practices` — Software Mansion 針對 New Architecture 的正式環境 React Native / Expo 指引，含 Reanimated 動畫、Gesture Handler、worklets 多執行緒、SVG、音訊與裝置端 AI 子指南 | `npx skills add software-mansion-labs/skills --skill react-native-best-practices` |
+| [callstack/react-native-testing-library](https://github.com/callstack/react-native-testing-library) 🔺 官方 | `react-native-testing` — 以 React Native Testing Library v13/v14 撰寫、審查與修正 React Native 元件測試：render、screen、queries、Jest matchers、userEvent、fireEvent、waitFor、非同步寫法 | `npx skills add callstack/react-native-testing-library --skill react-native-testing` |
 
 ---
 

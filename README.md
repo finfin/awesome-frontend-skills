@@ -83,6 +83,8 @@ npx skills add <owner/repo> --all
 | [vueuse/skills](https://github.com/vueuse/skills) 🔺 Official | `vueuse-functions` — VueUse composable function best practices | `npx skills add vueuse/skills --skill vueuse-functions` |
 | [vuejs-ai/skills](https://github.com/vuejs-ai/skills) | `vue-pinia-best-practices` — Pinia state management best practices | `npx skills add vuejs-ai/skills --skill vue-pinia-best-practices` |
 | [vuejs-ai/skills](https://github.com/vuejs-ai/skills) | `create-adaptable-composable` — Reusable composable design patterns | `npx skills add vuejs-ai/skills --skill create-adaptable-composable` |
+| [vuejs-ai/skills](https://github.com/vuejs-ai/skills) | `vue-router-best-practices` — Vue Router 4 patterns: navigation guards, route params, route-component lifecycle interactions | `npx skills add vuejs-ai/skills --skill vue-router-best-practices` |
+| [vuejs-ai/skills](https://github.com/vuejs-ai/skills) | `vue-testing-best-practices` — Vue testing with Vitest and Vue Test Utils: component tests, mocking, testing patterns, Playwright for E2E | `npx skills add vuejs-ai/skills --skill vue-testing-best-practices` |
 
 > 📌 Vue.js has no official SKILL.md yet, but high-quality community skills are available.
 
@@ -144,6 +146,7 @@ npx skills add <owner/repo> --all
 | [vercel/components.build](https://github.com/vercel/components.build) 🔺 Official | `building-components` — Vercel component building guide | `npx skills add vercel/components.build --skill building-components` |
 | [mui/material-ui](https://github.com/mui/material-ui) 🔺 Official | `material-ui-styling`, `material-ui-theming`, `material-ui-nextjs`, `material-ui-tailwind` — Official MUI guidance: sx vs styled vs theme overrides, createTheme/colorSchemes/CSS variables, Next.js App Router integration, Tailwind v4 cascade layers | `npx skills add mui/material-ui --skill material-ui-styling` |
 | [chakra-ui/chakra-ui](https://github.com/chakra-ui/chakra-ui) 🔺 Official | `chakra-ui-builder`, `chakra-ui-migrate`, `chakra-ui-refactor` — Build Chakra UI v3 components and themes (tokens, semantic tokens, recipes), migrate v2 → v3, convert Tailwind/CSS Modules/styled-components code to Chakra | `npx skills add chakra-ui/chakra-ui --skill chakra-ui-builder` |
+| [vercel/ai-elements](https://github.com/vercel/ai-elements) 🔺 Official | `ai-elements` — Build AI chat interfaces with AI Elements components (built on shadcn/ui): conversations, messages, tool displays, prompt inputs | `npx skills add vercel/ai-elements --skill ai-elements` |
 
 ---
 
@@ -173,6 +176,8 @@ npx skills add <owner/repo> --all
 | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) 🔺 Official | `gsap-core`, `gsap-timeline`, `gsap-scrolltrigger`, `gsap-plugins`, `gsap-react`, `gsap-frameworks`, `gsap-performance`, `gsap-utils` — Official GSAP skills: tweens and easing, timelines, ScrollTrigger, plugins (Flip, Draggable, ScrollSmoother), React `useGSAP`, Vue/Svelte lifecycle, performance | `npx skills add greensock/gsap-skills` |
 | [emilkowalski/skills](https://github.com/emilkowalski/skills) | `emil-design-eng`, `animate`, `review-animations`, `improve-animations`, `animation-performance`, `interrupt-ui` — Emil Kowalski's design-engineering skills: UI polish and interaction details, building animations that feel right, motion code review and audits, frame-budget performance, interruptible animations | `npx skills add emilkowalski/skills --skill emil-design-eng` |
 | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | `vercel-react-view-transitions` — React View Transition API (`<ViewTransition>`, `addTransitionType`, view-transition pseudo-elements): page and route transitions, shared elements, enter/exit, list reorder, Next.js integration | `npx skills add vercel-labs/agent-skills --skill vercel-react-view-transitions` |
+| [motiondivision/ai-kit](https://github.com/motiondivision/ai-kit) 🔺 Official | `motion`, `animate`, `css-spring`, `performance-audit`, `upgrade` — Official Motion (formerly Framer Motion) AI Kit: animations in JS/React/Vue with CSS or Motion, CSS spring easing as `linear()`, MotionScore performance audits (Motion+), upgrades from framer-motion or GSAP; `npx motion-ai` installs the `/motion` skill and Motion's hosted MCP server, which serves the skills | `npx motion-ai` |
+| [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) | `motion-design` — Motion design principles for UI: timing, easing, choreography and Disney animation principles for transitions, micro-interactions, loading states and scroll effects; works with CSS, Framer Motion, GSAP, Lottie or any animation system | `npx skills add LottieFiles/motion-design-skill --skill motion-design` |
 
 ---
 
@@ -194,6 +199,8 @@ npx skills add <owner/repo> --all
 | [cloudflare/skills](https://github.com/cloudflare/skills) | `web-perf` — Audit, diagnose and optimize loading and interaction performance, Core Web Vitals and Lighthouse performance scores from Chrome DevTools traces (requires Chrome DevTools MCP) | `npx skills add cloudflare/skills --skill web-perf` |
 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) 🔺 Official | `chrome-devtools`, `a11y-debugging`, `debug-optimize-lcp`, `memory-leak-debugging`, `chrome-devtools-cli` — Official Chrome DevTools MCP skills: debugging and browser automation, accessibility audits based on web.dev guidance, LCP diagnosis and optimization, memory-leak hunting | `npx skills add ChromeDevTools/chrome-devtools-mcp --skill chrome-devtools` |
 | [storybookjs/skills](https://github.com/storybookjs/skills) 🔺 Official | `write-stories`, `test-stories`, `ui-review`, `component-docs`, `storybook-setup`, `storybook-upgrade` — Official Storybook skills: story-writing rules (states, play functions, mocks), story tests with accessibility checks, visual UI review pages, component docs lookup, setup and upgrades | `npx skills add storybookjs/skills --skill write-stories` |
+| [cypress-io/ai-toolkit](https://github.com/cypress-io/ai-toolkit) 🔺 Official | `cypress-author`, `cypress-explain`, `cypress-docs`, `cypress-tap` — Official Cypress skills: create, update and fix E2E and component tests (including flaky ones), explain and review tests, look up the official docs, drive a `cypress open` session with `cypress tap` to rerun specs and inspect logs and the DOM (more: `cypress-cloud-cli`, `cypress-cloud-mcp`) | `npx skills add cypress-io/ai-toolkit` |
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | `browser-testing-with-devtools` — Test in real browsers through Chrome DevTools MCP: inspect the DOM, capture console errors, analyze network requests, profile performance, verify visual output with runtime data (requires Chrome DevTools MCP) | `npx skills add addyosmani/agent-skills --skill browser-testing-with-devtools` |
 
 ---
 
@@ -215,6 +222,7 @@ npx skills add <owner/repo> --all
 | [bmad-labs/skills](https://github.com/bmad-labs/skills) | `typescript-unit-testing` — TS/NestJS unit testing with Jest, DeepMocked, mongodb-memory-server, pg-mem, Kafka, and Redis | `npx skills add bmad-labs/skills --skill typescript-unit-testing` |
 | [bmad-labs/skills](https://github.com/bmad-labs/skills) | `typescript-e2e-testing` — TypeScript E2E testing strategy and TDD workflow | `npx skills add bmad-labs/skills --skill typescript-e2e-testing` |
 | [SpillwaveSolutions/mastering-typescript-skill](https://github.com/SpillwaveSolutions/mastering-typescript-skill) | `mastering-typescript` — Enterprise-grade TypeScript 5.9+: generics, mapped types, conditional types, satisfies operator, Zod validation, React + NestJS integration, modern toolchain (Vite 7, pnpm, ESLint 9) | `npx skills add SpillwaveSolutions/mastering-typescript-skill --skill mastering-typescript` |
+| [wshobson/agents](https://github.com/wshobson/agents) | `typescript-advanced-types` — TypeScript's advanced type system: generics, conditional types, mapped types, template literal types and utility types for reusable, type-safe type utilities | `npx skills add wshobson/agents --skill typescript-advanced-types` |
 
 ---
 
@@ -270,6 +278,7 @@ npx skills add <owner/repo> --all
 | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) 🔺 Official | `vercel-react-native-skills` — Vercel's React Native and Expo best practices (list performance, animations, native modules) | `npx skills add vercel-labs/agent-skills --skill vercel-react-native-skills` |
 | [expo/skills](https://github.com/expo/skills) 🔺 Official | Expo development best practices | `npx skills add expo/skills` |
 | [software-mansion-labs/skills](https://github.com/software-mansion-labs/skills) 🔺 Official | `react-native-best-practices` — Software Mansion's production React Native / Expo guidance on the New Architecture, with sub-guides for Reanimated animations, Gesture Handler, worklets multithreading, SVG, audio and on-device AI | `npx skills add software-mansion-labs/skills --skill react-native-best-practices` |
+| [callstack/react-native-testing-library](https://github.com/callstack/react-native-testing-library) 🔺 Official | `react-native-testing` — Write, review and fix React Native component tests with React Native Testing Library v13/v14: render, screen, queries, Jest matchers, userEvent, fireEvent, waitFor, async patterns | `npx skills add callstack/react-native-testing-library --skill react-native-testing` |
 
 ---
 
