@@ -174,6 +174,7 @@ npx skills add <owner/repo> --all
 | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) 🔺 官方 | `gsap-core`、`gsap-timeline`、`gsap-scrolltrigger`、`gsap-plugins`、`gsap-react`、`gsap-frameworks`、`gsap-performance`、`gsap-utils` — GSAP 官方技能：tween 與 easing、timeline、ScrollTrigger、外掛（Flip、Draggable、ScrollSmoother）、React `useGSAP`、Vue/Svelte 生命週期、效能 | `npx skills add greensock/gsap-skills` |
 | [emilkowalski/skills](https://github.com/emilkowalski/skills) | `emil-design-eng`、`animate`、`review-animations`、`improve-animations`、`animation-performance`、`interrupt-ui` — Emil Kowalski 的設計工程技能：UI 打磨與互動細節、做出手感對的動畫、動態程式碼審查與稽核、影格預算內的效能、可中斷的動畫 | `npx skills add emilkowalski/skills --skill emil-design-eng` |
 | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | `vercel-react-view-transitions` — React View Transition API（`<ViewTransition>`、`addTransitionType`、view-transition 偽元素）：頁面與路由轉場、共享元素、進出場、列表重新排序、Next.js 整合 | `npx skills add vercel-labs/agent-skills --skill vercel-react-view-transitions` |
+| [ambershen/natural-effect](https://github.com/ambershen/natural-effect) | `simulate-natural-water`, `simulate-natural-ice`, `simulate-natural-fog`, `simulate-natural-sand`, `simulate-natural-snow`, `natural-motion-interaction`, `temporary-canvas` — 使用不需額外套件的 JavaScript 範例，製作支援滑鼠、觸控與觸控筆的水、冰、霧、沙和雪互動效果 | `npx skills add ambershen/natural-effect` |
 
 ---
 
