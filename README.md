@@ -144,6 +144,7 @@ npx skills add <owner/repo> --all
 | [vercel/components.build](https://github.com/vercel/components.build) 🔺 Official | `building-components` — Vercel component building guide | `npx skills add vercel/components.build --skill building-components` |
 | [mui/material-ui](https://github.com/mui/material-ui) 🔺 Official | `material-ui-styling`, `material-ui-theming`, `material-ui-nextjs`, `material-ui-tailwind` — Official MUI guidance: sx vs styled vs theme overrides, createTheme/colorSchemes/CSS variables, Next.js App Router integration, Tailwind v4 cascade layers | `npx skills add mui/material-ui --skill material-ui-styling` |
 | [chakra-ui/chakra-ui](https://github.com/chakra-ui/chakra-ui) 🔺 Official | `chakra-ui-builder`, `chakra-ui-migrate`, `chakra-ui-refactor` — Build Chakra UI v3 components and themes (tokens, semantic tokens, recipes), migrate v2 → v3, convert Tailwind/CSS Modules/styled-components code to Chakra | `npx skills add chakra-ui/chakra-ui --skill chakra-ui-builder` |
+| [vincentkoc/overprint](https://github.com/vincentkoc/overprint) | `overprint` — Compose data tables, charts and forms with native HTML or SolidJS and check keyboard order, focus and empty states. | `npx skills add vincentkoc/overprint --skill overprint` |
 
 ---
 
