@@ -238,6 +238,7 @@ npx skills add <owner/repo> --all
 | [remotion-dev/skills](https://github.com/remotion-dev/skills) 🔺 官方 | `remotion-best-practices` — React 影片製作；作為入口，導向各個 Remotion 官方技能（建立專案、markup 與動畫、字幕、地圖、渲染、Studio、升級） | `npx skills add remotion-dev/skills` |
 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | `remotion` — Stitch + Remotion 影片製作 | `npx skills add google-labs-code/stitch-skills --skill remotion` |
 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) 🔺 官方 | `hyperframes` — 用 HyperFrames 以 HTML/CSS 製作、編輯、加上動畫並渲染影片（產品發表片、解說影片、字幕、圖表、標題卡） | `npx skills add heygen-com/hyperframes --skill hyperframes` |
+| [Chrixtia/open-mograph](https://github.com/Chrixtia/open-mograph) | `open-mograph`, `open-mograph-production-team`, `open-mograph-repo-launch`, `open-mograph-shorts`, `open-mograph-dataviz`, `open-mograph-web-canvas` — Six agent skills that turn a brief into editable motion graphics with Remotion, Three.js and HTML Canvas (storyboards, VFX/CGI, sound, QA review) | `npx skills add Chrixtia/open-mograph` |
 
 ---
 
