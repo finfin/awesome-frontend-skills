@@ -237,6 +237,7 @@ npx skills add <owner/repo> --all
 | [remotion-dev/skills](https://github.com/remotion-dev/skills) 🔺 Official | `remotion-best-practices` — React-based video production; entry point that routes to the official Remotion skills (create, markup and animation, captions, maps, render, Studio, upgrade) | `npx skills add remotion-dev/skills` |
 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | `remotion` — Stitch + Remotion video production | `npx skills add google-labs-code/stitch-skills --skill remotion` |
 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) 🔺 Official | `hyperframes` — Make, edit, animate and render videos written in HTML/CSS with HyperFrames (launch films, explainers, captions, charts, title cards) | `npx skills add heygen-com/hyperframes --skill hyperframes` |
+| [Chrixtia/open-mograph](https://github.com/Chrixtia/open-mograph) | `open-mograph`, `open-mograph-production-team`, `open-mograph-repo-launch`, `open-mograph-shorts`, `open-mograph-dataviz`, `open-mograph-web-canvas` — Six agent skills that turn a brief into editable motion graphics with Remotion, Three.js and HTML Canvas (storyboards, VFX/CGI, sound, QA review) | `npx skills add Chrixtia/open-mograph` |
 
 ---
 
