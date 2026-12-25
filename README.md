@@ -6,6 +6,8 @@ A curated list of frontend-related Agent Skills repositories that include a `SKI
 
 [English](./README.md) | [繁體中文](./README-zh-TW.md)
 
+Want to add a skill? See [CONTRIBUTING.md](./CONTRIBUTING.md).
+
 ## Table of Contents
 
 - [Installation](#installation)
