@@ -2,7 +2,7 @@
 
 [English](#contributing) | [繁體中文](#貢獻指南)
 
-Thanks for suggesting a skill! These rules apply to new submissions.
+Thanks for suggesting a skill! This list helps people find useful, general-purpose frontend skills. The rules below apply to new submissions.
 
 ## Requirements
 
@@ -11,7 +11,7 @@ A submission must meet all of these:
 1. It is a public, non-archived GitHub repo with a real `SKILL.md` and an OSI-approved open source license.
 2. It is mainly for frontend development.
 3. `npx skills add <owner/repo> --list` finds the skill, and its name matches the `name` in the `SKILL.md` frontmatter.
-4. The repo has been public for at least 30 days, **and** has either 100+ stars or about 1,000+ weekly installs on [skills.sh](https://skills.sh).
+4. It is already useful to others. We look for a repo that has been public for at least 30 days, **and** has either 100+ stars or about 1,000+ weekly installs on [skills.sh](https://skills.sh).
 5. It is not locked behind payment. If it needs an account, MCP server or external service, the description says so.
 
 ## Format
@@ -36,7 +36,7 @@ Example row:
 
 # 貢獻指南
 
-感謝你推薦技能！以下規則適用於新的投稿。
+感謝你推薦技能！這份清單的目標是讓大家找到好用、通用的前端技能。以下規則適用於新的投稿。
 
 ## 必要條件
 
@@ -45,7 +45,7 @@ Example row:
 1. 是公開且未封存的 GitHub 儲存庫，內含真正的 `SKILL.md` 與 OSI 認可的開源授權。
 2. 主要用於前端開發。
 3. `npx skills add <owner/repo> --list` 找得到該技能，且名稱與 `SKILL.md` frontmatter 的 `name` 一致。
-4. 儲存庫已公開至少 30 天，**而且**有 100 顆以上的星星，或在 [skills.sh](https://skills.sh) 上每週約 1,000 次以上的安裝。
+4. 已經有人覺得好用。判斷依據是儲存庫已公開至少 30 天，**而且**有 100 顆以上的星星，或在 [skills.sh](https://skills.sh) 上每週約 1,000 次以上的安裝。
 5. 不需付費才能使用。若需要帳號、MCP 伺服器或外部服務，必須在說明中註明。
 
 ## 格式
