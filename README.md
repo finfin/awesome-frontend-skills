@@ -163,6 +163,7 @@ npx skills add <owner/repo> --all
 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | `design-taste-frontend` — Anti-slop frontend skill: art direction, real imagery, one coherent visual system and a browser check instead of generic AI page patterns | `npx skills add Leonxlnx/taste-skill --skill design-taste-frontend` |
 | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | `hallmark` — Anti-AI-slop design skill for new websites and pages that look designed, not generated; `redesign <path>` and `audit <path>` modes; static checks, plus browser checks when Puppeteer and Chrome are available | `npx skills add Nutlope/hallmark --skill hallmark` |
 | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | `better-interface`, `better-ui`, `better-accessibility`, `interface-review` — Jakub Krehel's interface skills: one ranked review across accessibility, layout, writing, typography, color, UI polish and motion; exact values for radius, optical alignment, shadows and icon states; WCAG 2.2 keyboard, focus and ARIA fixes; review a branch or PR for interface regressions (more: `better-typography`, `better-colors`, `better-motion`, …) | `npx skills add jakubkrehel/skills --skill better-interface` |
+| [oscarmiranda90/uimami-skill](https://github.com/oscarmiranda90/uimami-skill) | `uimami` — Compare mobile UI references via MCP and critique an existing screen without editing code. Requires a UIMAMI account. | `npx skills add oscarmiranda90/uimami-skill --skill uimami` |
 
 ---
 
