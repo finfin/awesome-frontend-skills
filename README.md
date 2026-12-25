@@ -55,6 +55,7 @@ npx skills add <owner/repo> --all
 |---|---|---|
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | `frontend-ui-engineering` — Component architecture, design systems, state management, responsive design, WCAG 2.1 AA accessibility; auto-triggers when building or modifying user-facing interfaces | `npx skills add addyosmani/agent-skills --skill frontend-ui-engineering` |
 | [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) | `modern-web-guidance` — Chrome team's searchable guide to current web-platform best practices for HTML/CSS/client-side JS (dialogs/popovers, anchor positioning, container queries, view transitions, forms, Core Web Vitals, accessibility); steers agents away from outdated patterns | `npx skills add GoogleChrome/modern-web-guidance --skill modern-web-guidance` |
+| [Simon-He95/markstream-vue](https://github.com/Simon-He95/markstream-vue) | 12 `markstream-*` skills — Install, migrate, customize, and integrate streaming Markdown rendering for AI chat across Vue/Nuxt, React, Solid, Svelte, Angular, and Vue 2 | `npx skills add Simon-He95/markstream-vue` |
 
 ### React
 

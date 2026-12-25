@@ -56,6 +56,7 @@ npx skills add <owner/repo> --all
 |---|---|---|
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | `frontend-ui-engineering` — 元件架構、設計系統、狀態管理、響應式設計、WCAG 2.1 AA 無障礙設計；建立或修改使用者介面時自動觸發 | `npx skills add addyosmani/agent-skills --skill frontend-ui-engineering` |
 | [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) | `modern-web-guidance` — Chrome 團隊維護、可搜尋的現代 Web 平台最佳實踐，涵蓋 HTML/CSS/前端 JS（dialog/popover、anchor positioning、container queries、view transitions、表單、Core Web Vitals、無障礙）；避免 AI 寫出過時的寫法 | `npx skills add GoogleChrome/modern-web-guidance --skill modern-web-guidance` |
+| [Simon-He95/markstream-vue](https://github.com/Simon-He95/markstream-vue) | 12 個 `markstream-*` 技能 — 安裝、遷移、自訂並整合 AI 對話的串流 Markdown 渲染，支援 Vue/Nuxt、React、Solid、Svelte、Angular 與 Vue 2 | `npx skills add Simon-He95/markstream-vue` |
 
 ### React
 
