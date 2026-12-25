@@ -1,7 +1,6 @@
 <!-- Adding a skill? Read CONTRIBUTING.md first. For other changes, delete this template. -->
 
 - **Repo:** 
-- **Affiliation** (author, maintainer, employee, or none): 
 - **Stars:** 
 - **skills.sh weekly installs** (or "not listed"): 
 

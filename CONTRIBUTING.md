@@ -19,7 +19,6 @@ A submission must meet all of these:
 - One repo per PR, at most one row, added to both `README.md` and `README-zh-TW.md`.
 - Describe what it does in one sentence, without marketing language.
 - Use 🔺 Official only if the framework's or tool's own org owns the repo. Official repos must still meet requirement 4.
-- Self-submissions are welcome. Disclose your affiliation in the PR.
 
 Example row:
 
@@ -54,7 +53,6 @@ Example row:
 - 每個 PR 只收一個儲存庫、最多一列，並同時加到 `README.md` 與 `README-zh-TW.md`。
 - 用一句話說明用途，不使用行銷用語。
 - 只有儲存庫屬於該框架或工具的官方組織時，才能標示 🔺 官方。官方儲存庫仍須符合必要條件第 4 點。
-- 歡迎投稿自己的作品，請在 PR 中揭露你與該專案的關係。
 
 範例：
 
