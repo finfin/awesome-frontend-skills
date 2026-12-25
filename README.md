@@ -140,6 +140,7 @@ npx skills add <owner/repo> --all
 | Repository | Skill | Install |
 |---|---|---|
 | [shadcn/ui](https://ui.shadcn.com/docs/skills) 🔺 Official | `shadcn` — Project detection (isRSC, Tailwind version, iconLibrary), strict composition rules (FieldGroup, semantic colors, gap layout, icon `data-icon`), CLI workflow | `npx shadcn@latest add skills` |
+| [Gelatin UI](https://gelatinui.com/docs/agent-skill) 🔺 Official | `gelatin-ui` — Select React components and check their usage with the Gelatin UI MCP server. | `npx skills add https://gelatinui.com -a claude-code` |
 | [wshobson/agents](https://github.com/wshobson/agents) | `tailwind-design-system` — Tailwind v4 CSS-first design system (`@theme` config, CVA components, Compound Components, dark mode, native CSS animations) | `npx skills add wshobson/agents --skill tailwind-design-system` |
 | [giuseppe-trisciuoglio/developer-kit](https://github.com/giuseppe-trisciuoglio/developer-kit) | `shadcn-ui` — Complete shadcn/ui guide (Radix UI, Zod form validation, charts, controlled components) | `npx skills add giuseppe-trisciuoglio/developer-kit --skill shadcn-ui` |
 | [jezweb/claude-skills](https://github.com/jezweb/claude-skills) | `tailwind-theme-builder` — Tailwind v4 + shadcn/ui theming setup: CSS variables via `@theme inline`, dark mode toggle, v3 → v4 migration fixes (Claude Code only) | `npx skills add jezweb/claude-skills --skill tailwind-theme-builder` |
