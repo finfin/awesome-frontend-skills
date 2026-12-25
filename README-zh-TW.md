@@ -6,6 +6,8 @@
 >
 > 不收錄： llms.txt、.cursorrules、AGENTS.md、CLAUDE.md 等其他格式。
 
+想推薦技能？請先閱讀[貢獻指南](./CONTRIBUTING.md#貢獻指南)。
+
 ## 目錄
 
 - [安裝工具](#安裝工具)
