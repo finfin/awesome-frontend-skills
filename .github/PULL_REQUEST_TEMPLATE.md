@@ -7,7 +7,7 @@
 
 ## Requirements
 
-- [ ] Public, non-archived GitHub repo with a real `SKILL.md` and a license
+- [ ] Public, non-archived GitHub repo with a real `SKILL.md` and an OSI-approved open source license (not source-available, such as FSL or BSL)
 - [ ] Mainly for frontend development
 - [ ] `npx skills add <owner/repo> --list` finds the skill, and its name matches the frontmatter `name`
 - [ ] Public for at least 30 days, and 100+ stars or about 1,000+ weekly installs on skills.sh
